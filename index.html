@@ -40,5 +40,36 @@ h2{margin:40px 0 12px}
 <p>Email: <a href="mailto:omkarogale56@gmail.com">omkarogale56@gmail.com</a></p>
 <p><a href="https://www.linkedin.com/in/onkar-ogale-9820a9424">My LinkedIn profile</a></p>
 </main>
+<style>
+  .hide { opacity: 0; transform: translateY(30px); }
+  main > * { transition: opacity .8s, transform .8s; }
+</style>
+<script>
+  const watcher = new IntersectionObserver(list => {
+    list.forEach(item => {
+      if (item.isIntersecting) item.target.classList.remove('hide');
+    });
+  });
+  document.querySelectorAll('main > *').forEach(el => {
+    el.classList.add('hide');
+    watcher.observe(el);
+  });
+
+  let running = true;
+  let y = window.scrollY;
+  ['wheel', 'touchstart', 'mousedown', 'keydown'].forEach(e =>
+    window.addEventListener(e, () => running = false)
+  );
+  function autoScroll() {
+    if (!running) return;
+    y += 0.8;
+    window.scrollTo({ top: y, behavior: 'instant' });
+    if (y < document.body.scrollHeight - window.innerHeight) {
+      requestAnimationFrame(autoScroll);
+    }
+  }
+  setTimeout(autoScroll, 2000);
+</script>
+
 </body>
 </html>
