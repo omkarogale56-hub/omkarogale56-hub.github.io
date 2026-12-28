@@ -19,14 +19,12 @@ h2{margin:40px 0 12px}
 </head>
 <body>
 <main>
-<img class="photo" style="object-fit:cover;object-position:50% 35%" src="IMG_3506.jpeg" alt="Om Yogesh Ogale">
-<p class="role">Aspiring Software Tester</p>
-<h1>Om Yogesh Ogale</h1>
-<p>I am a Computer Diploma student. I am learning manual testing and I want to start my career as a software tester.</p>
-
+<img class="photo" style="display:block;margin:0 auto;object-fit:cover;object-position:50% 35%" src="IMG_3506.jpeg" alt="Om Yogesh Ogale">
+<h1 style="text-align:center">Om Yogesh Ogale</h1>
+<p class="role" style="text-align:center">Aspiring Software Tester</p>
+<p style="text-align:center">I am a Computer Diploma student. I am learning manual testing and I want to start my career as a software tester.</p>
 <h2>Skills</h2>
-<ul class="skills"><li>Manual Testing</li><li>Test Cases</li><li>Bug Reporting</li><li>Jira</li></ul>
-
+<ul class="skills"><li>Manual Testing</li><li>Test Cases</li><li>Bug Reporting</li><li>Jira</li><li>Severity &amp; Priority</li><li>GitHub Pages (Basics)</li></ul>
 <h2>Practice project: Sauce Demo login</h2>
 <p>Login page testing on <a href="https://www.saucedemo.com">saucedemo.com</a>, a website made for testing practice.</p>
 <div class="case"><b>TC-01: Correct username and password</b><br>Expected: the Products page opens.</div>
@@ -124,30 +122,5 @@ h2{margin:40px 0 12px}
     card.addEventListener('pointerleave', () => card.style.transform = '');
   });
 </script>
-<style>
-  .dp { display: block; margin: 30px auto 10px; width: 160px; height: 160px;
-        border-radius: 50%; object-fit: cover;
-        border: 3px solid #4dd8ff; box-shadow: 0 0 25px #4dd8ff88; }
-  h1, h1 + p { text-align: center; }
-</style>
-<script>
-  // photo naam ke upar
-  const photo = document.createElement('img');
-  photo.src = 'photo.jpg';
-  photo.alt = 'My photo';
-  photo.className = 'dp';
-  document.querySelector('h1').before(photo);
-
-  // extra skills
-  const list = document.querySelector('.skills');
-  ['Bug Reporting', 'Severity & Priority', 'GitHub Pages (Basics)'].forEach(name => {
-    if (!list.textContent.includes(name)) {
-      const li = document.createElement('li');
-      li.textContent = name;
-      list.appendChild(li);
-    }
-  });
-</script>
-
 </body>
 </html>
