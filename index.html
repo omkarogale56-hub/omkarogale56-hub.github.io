@@ -124,5 +124,30 @@ h2{margin:40px 0 12px}
     card.addEventListener('pointerleave', () => card.style.transform = '');
   });
 </script>
+<style>
+  .dp { display: block; margin: 30px auto 10px; width: 160px; height: 160px;
+        border-radius: 50%; object-fit: cover;
+        border: 3px solid #4dd8ff; box-shadow: 0 0 25px #4dd8ff88; }
+  h1, h1 + p { text-align: center; }
+</style>
+<script>
+  // photo naam ke upar
+  const photo = document.createElement('img');
+  photo.src = 'photo.jpg';
+  photo.alt = 'My photo';
+  photo.className = 'dp';
+  document.querySelector('h1').before(photo);
+
+  // extra skills
+  const list = document.querySelector('.skills');
+  ['Bug Reporting', 'Severity & Priority', 'GitHub Pages (Basics)'].forEach(name => {
+    if (!list.textContent.includes(name)) {
+      const li = document.createElement('li');
+      li.textContent = name;
+      list.appendChild(li);
+    }
+  });
+</script>
+
 </body>
 </html>
