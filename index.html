@@ -60,13 +60,13 @@ h2{margin:40px 0 12px}
   );
   function autoScroll() {
     if (!running) return;
-    y += 0.8;
+    y += 0.9;
     window.scrollTo({ top: y, behavior: 'instant' });
     if (y < document.body.scrollHeight - window.innerHeight) {
       requestAnimationFrame(autoScroll);
     }
   }
-  setTimeout(autoScroll, 2000);
+  setTimeout(autoScroll, 3000);
 </script>
 <style>
   html { background: #0a0f2c !important; }
@@ -137,26 +137,7 @@ h2{margin:40px 0 12px}
          cursor: pointer; transition: left 1.5s, top 1.5s; }
   #score { position: fixed; right: 12px; bottom: 12px; z-index: 50; background: #131b45;
            border: 1px solid #4dd8ff; border-radius: 20px; padding: 6px 14px; color: #fff; }
-</style>
-<div id="intro"></div>
-<div id="bug">🐞</div>
-<div id="score">Bugs caught: 0</div>
-<script>
-(() => {
-  const intro = document.getElementById('intro');
-  ['> Starting test...', '> Loading portfolio... PASS ✅', '> Checking skills... PASS ✅',
-   '> 1 bug found 🐞 Catch it!', '> Welcome to my world 🚀'].forEach((text, i) => {
-    setTimeout(() => {
-      const line = document.createElement('div');
-      line.textContent = text;
-      intro.appendChild(line);
-    }, i * 700);
-  });
-  setTimeout(() => {
-    intro.classList.add('gone');
-    if (typeof y !== 'undefined') y = 0;
-    window.scrollTo(0, 0);
-  }, 4200);
+
 
   const bug = document.getElementById('bug');
   const score = document.getElementById('score');
