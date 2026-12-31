@@ -4,141 +4,102 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Om Yogesh Ogale</title>
-<meta name="description" content="Software testing portfolio of Om Yogesh Ogale">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#f3f6f5;color:#14231f;font:16px/1.6 system-ui,sans-serif}
-main{max-width:720px;margin:auto;padding:32px 16px}
-h1{font-size:2.4rem;line-height:1.15;margin:8px 0}
-h2{margin:40px 0 12px}
-.photo{width:160px;height:160px;border-radius:50%;border:3px solid #0b7a5c}
-.role,a{color:#0b7a5c;font-weight:600}
-.skills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
-.skills li{border:1px solid #0b7a5c;border-radius:4px;padding:6px 12px}
-.case{background:#fff;border:1px solid #d5dfdb;border-radius:8px;padding:14px 16px;margin-bottom:12px}
+:root{--bg:#07090d;--card:#10141c;--fg:#eef1f6;--mute:#98a2b5;--line:#232a37;--amber:#ffb454;--teal:#3fe0c5;--red:#ff5d6c;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden}
+.wrap{max-width:860px;margin:auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+h1,h2{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.02em;margin:0;line-height:.95}
+h2{font-size:clamp(2.4rem,9vw,3.8rem);margin-bottom:22px}
+a{color:var(--teal);overflow-wrap:anywhere}
+a:focus-visible{outline:2px solid var(--amber);outline-offset:4px}
+.hero{position:relative;min-height:620px;display:flex;align-items:flex-end;overflow:hidden;padding-block:48px 40px;isolation:isolate;
+ background:radial-gradient(60% 45% at 80% 12%,#ffb45455,transparent 70%),radial-gradient(70% 55% at 8% 70%,#3fe0c533,transparent 70%),linear-gradient(180deg,#0b0f17,var(--bg))}
+.hero .wrap{width:100%}
+.spot{position:absolute;inset:0;z-index:-1;background:radial-gradient(340px circle at var(--x,70%) var(--y,30%),#ffffff1c,transparent 70%);pointer-events:none}
+.beam{position:absolute;top:-30%;left:-50%;width:35%;height:160%;z-index:-1;transform:rotate(18deg);background:linear-gradient(90deg,transparent,#ffffff14,transparent);animation:sweep 7s ease-in-out infinite}
+@keyframes sweep{0%,15%{left:-50%}70%,100%{left:130%}}
+.photo{width:190px;height:240px;object-fit:cover;display:block;border-radius:110px 110px 14px 14px;border:1px solid #ffffff33;box-shadow:-18px 18px 60px #3fe0c533,18px -10px 60px #ffb45440;margin-bottom:26px}
+.role{color:var(--amber);font-weight:800;margin:0 0 8px}
+h1{font-size:clamp(4rem,19vw,9rem);background:linear-gradient(100deg,#fff 35%,var(--amber) 50%,#fff 65%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{from{background-position:100% 0}to{background-position:-150% 0}}
+.lead{max-width:46ch;color:var(--mute);margin:16px 0 24px}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:800;text-decoration:none;margin:0 8px 8px 0}
+.btn.a{background:var(--amber);color:#1a1000}
+.btn.b{border:1px solid #ffffff44;color:var(--fg)}
+.enter{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{transform:translateY(34px);filter:blur(8px)}to{transform:none;filter:none}}
+.ticker{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:14px 0;font:400 1.5rem 'Bebas Neue',Impact,sans-serif;letter-spacing:.08em;color:var(--mute)}
+.ticker div{display:inline-block;animation:run 18s linear infinite}
+.ticker span{padding-right:34px}.ticker b{color:var(--teal);font-weight:400;padding-right:34px}
+@keyframes run{to{transform:translateX(-50%)}}
+section{padding-block:56px 8px}
+.card{background:linear-gradient(160deg,#141a25,var(--card));border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:14px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--teal)}
+.card h3{margin:4px 0 6px;font-size:1.05rem}
+.card p{margin:4px 0;color:var(--mute)}
+.id{font:500 .8rem 'JetBrains Mono',monospace;color:var(--teal)}
+.bug{border-color:#ff5d6c66;box-shadow:0 0 50px #ff5d6c22}
+.bug .id{color:var(--red)}
+.tags{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.tags li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 16px;font-weight:600}
+footer{padding-block:64px 48px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<main>
-<img class="photo" style="display:block;margin:0 auto;object-fit:cover;object-position:50% 35%" src="IMG_3506.jpeg" alt="Om Yogesh Ogale">
-<h1 style="text-align:center">Om Yogesh Ogale</h1>
-<p class="role" style="text-align:center">Software Tester</p>
-<p style="text-align:center">I am a Computer Diploma student. I am learning manual testing and I want to start my career as a software tester.</p>
-<h2>Skills</h2>
-<ul class="skills"><li>Manual Testing</li><li>Test Cases</li><li>Bug Reporting</li><li>Jira</li><li>Severity &amp; Priority</li><li>GitHub Pages (Basics)</li></ul>
-<h2>Practice project: Sauce Demo login</h2>
-<p>Login page testing on <a href="https://www.saucedemo.com">saucedemo.com</a>, a website made for testing practice.</p>
-<div class="case"><b>TC-01: Correct username and password</b><br>Expected: the Products page opens.</div>
-<div class="case"><b>TC-02: Wrong password</b><br>Expected: an error message is shown.</div>
-<div class="case"><b>TC-03: Empty fields</b><br>Expected: a message says the username is required.</div>
-
-<h2>Education</h2>
-<p><b>Computer Diploma<br>Sau. Shantidevi Chavan Polytechnic</p>
-
-<h2>Contact</h2>
+<header class="hero"><div class="spot"></div><div class="beam"></div><div class="wrap enter">
+<img class="photo" src="photo.jpg" alt="Om Yogesh Ogale">
+<p class="role">Aspiring Software Tester</p>
+<h1>OM YOGESH OGALE</h1>
+<p class="lead">I like finding mistakes and improving software. I am a Computer Diploma student and I want to start my career in testing.</p>
+<a class="btn a" href="#work">See my testing work</a><a class="btn b" href="#contact">Contact me</a>
+</div></header>
+<div class="ticker" aria-hidden="true"><div><b>FIND THE BUG</b><span>TEST CASES</span><span>BUG REPORTS</span><span>JIRA</span><b>MAKE IT BETTER</b><span>MANUAL TESTING</span><b>FIND THE BUG</b><span>TEST CASES</span><span>BUG REPORTS</span><span>JIRA</span><b>MAKE IT BETTER</b><span>MANUAL TESTING</span></div></div>
+<main class="wrap">
+<section id="work"><h2>Bug I found</h2>
+<article class="card bug"><span class="id">SCRUM-7 · Severity High · Priority High</span><h3>Checkout: typing Last Name changes First Name</h3><p>Found on saucedemo.com (practice website) with the problem_user account. Logged in Jira with a screenshot.</p></article></section>
+<section><h2>Login test cases</h2>
+<article class="card"><span class="id">TC-01</span><h3>Login with correct username and password</h3><p>Expected: the Products page opens.</p></article>
+<article class="card"><span class="id">TC-02</span><h3>Login with wrong password</h3><p>Expected: an error message is shown and the user stays on the login page.</p></article>
+<article class="card"><span class="id">TC-03</span><h3>Login with empty fields</h3><p>Expected: a message says the username is required.</p></article>
+</section>
+<section><h2>Experience and project</h2>
+<article class="card"><span class="id">Internship · 3 months</span><h3>Java Intern, Passion Software</h3><p>Frontend, backend, SQL, JavaScript, HTML and CSS.</p></article>
+<article class="card"><span class="id">Final year project</span><h3>Student Management System</h3><p>A website to manage student records.</p></article></section>
+<section><h2>Skills</h2><ul class="tags"><li>Manual Testing</li><li>Test Cases</li><li>Bug Reporting</li><li>Jira</li><li>Java</li><li>SQL</li><li>HTML, CSS, JavaScript</li></ul></section>
+<section><h2>Education</h2><article class="card"><h3>Computer Diploma (third year)</h3><p>Sau. Shantidevi Chavan Polytechnic</p></article></section>
+<footer id="contact"><h2>Let's work together</h2>
 <p>Email: <a href="mailto:omkarogale56@gmail.com">omkarogale56@gmail.com</a></p>
-<p><a href="https://www.linkedin.com/in/onkar-ogale-9820a9424">My LinkedIn profile</a></p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/onkar-ogale-9820a9424" target="_blank" rel="noopener">linkedin.com/in/onkar-ogale-9820a9424</a></p></footer>
 </main>
-<style>
-  .hide { opacity: 0; transform: translateY(30px); }
-  main > * { transition: opacity .8s, transform .8s; }
-</style>
 <script>
-  const watcher = new IntersectionObserver(list => {
-    list.forEach(item => {
-      if (item.isIntersecting) item.target.classList.remove('hide');
-    });
-  });
-  document.querySelectorAll('main > *').forEach(el => {
-    el.classList.add('hide');
-    watcher.observe(el);
-  });
-
-  let running = true;
-  let y = window.scrollY;
-  ['wheel', 'touchstart', 'mousedown', 'keydown'].forEach(e =>
-    window.addEventListener(e, () => running = false)
-  );
-  function autoScroll() {
-    if (!running) return;
-    y += 0.9;
-    window.scrollTo({ top: y, behavior: 'instant' });
-    if (y < document.body.scrollHeight - window.innerHeight) {
-      requestAnimationFrame(autoScroll);
-    }
-  }
-  setTimeout(autoScroll, 4000);
+const h=document.querySelector('.hero');
+h.addEventListener('pointermove',e=>{const r=h.getBoundingClientRect();h.style.setProperty('--x',e.clientX-r.left+'px');h.style.setProperty('--y',e.clientY-r.top+'px')});
 </script>
-<style>
-  html { background: #0a0f2c !important; }
-  body, main, header, footer { background: transparent !important; color: #e6ecff !important; }
-  h1, h2, h3, a { color: #4dd8ff !important; }
-  h2 { border-bottom: 1px solid #4dd8ff55; }
-  .case, .skills li {
-    background: #131b45 !important; color: #e6ecff !important;
-    border: 1px solid #4dd8ff66 !important;
-    box-shadow: 0 8px 20px #0008, 0 0 12px #4dd8ff33;
-  }
-  .case { transition: transform .2s, opacity .8s !important; }
-  #robo { position: fixed; inset: 0; z-index: -1; }
-</style>
-<canvas id="robo"></canvas>
+<canvas id="balls" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5;mix-blend-mode:screen"></canvas>
 <script>
-  // robotic lines
-  const c = document.getElementById('robo'), x = c.getContext('2d');
-  function size() { c.width = innerWidth; c.height = innerHeight; }
-  size(); addEventListener('resize', size);
-  const dots = Array.from({ length: 60 }, () => ({
-    x: Math.random() * innerWidth, y: Math.random() * innerHeight,
-    dx: Math.random() - 0.5, dy: Math.random() - 0.5
-  }));
-  function draw() {
-    x.clearRect(0, 0, c.width, c.height);
-    dots.forEach((a, i) => {
-      a.x += a.dx; a.y += a.dy;
-      if (a.x < 0 || a.x > c.width) a.dx *= -1;
-      if (a.y < 0 || a.y > c.height) a.dy *= -1;
-      x.fillStyle = '#4dd8ff';
-      x.fillRect(a.x, a.y, 2, 2);
-      dots.slice(i + 1).forEach(b => {
-        const d = Math.hypot(a.x - b.x, a.y - b.y);
-        if (d < 120) {
-          x.strokeStyle = 'rgba(77,216,255,' + (1 - d / 120) * 0.4 + ')';
-          x.beginPath(); x.moveTo(a.x, a.y); x.lineTo(b.x, b.y); x.stroke();
-        }
-      });
-    });
-    requestAnimationFrame(draw);
-  }
-  draw();
-
-  // 3D tilt cards
-  document.querySelectorAll('.case').forEach(card => {
-    card.addEventListener('pointermove', e => {
-      const r = card.getBoundingClientRect();
-      const px = (e.clientX - r.left) / r.width - 0.5;
-      const py = (e.clientY - r.top) / r.height - 0.5;
-      card.style.transform = `perspective(600px) rotateY(${px * 14}deg) rotateX(${-py * 14}deg) scale(1.03)`;
-    });
-    card.addEventListener('pointerleave', () => card.style.transform = '');
-  });
-</script>
-<style>
-  #intro { position: fixed; inset: 0; z-index: 999; background: #050818; color: #4dff9a;
-           font: 16px/2 monospace; display: flex; flex-direction: column;
-           justify-content: center; padding: 30px; transition: opacity .8s, transform .8s; }
-  #intro.gone { opacity: 0; transform: scale(1.6); pointer-events: none; }
-  h1 { animation: glitch 2.5s infinite; }
-  @keyframes glitch {
-    0%, 90%, 10% { text-shadow: 0 0 18px #4dd8ff; }
-    92% { text-shadow: -5px 0 #ff2e88, 5px 0 #00fff0; }
-    96% { text-shadow: 5px 0 #ff2e88, -5px 0 #00fff0; }
-  }
-  #bug { position: fixed; left: 20px; top: 70%; z-index: 50; font-size: 34px;
-         cursor: pointer; transition: left 1.5s, top 1.5s; }
-  #score { position: fixed; right: 12px; bottom: 12px; z-index: 50; background: #131b45;
-           border: 1px solid #4dd8ff; border-radius: 20px; padding: 6px 14px; color: #fff; }
-  });
+(()=>{
+const c=document.getElementById('balls'),x=c.getContext('2d');
+const colors=['255,180,84','63,224,197','255,255,255'];
+let w,h;
+function size(){w=c.width=innerWidth;h=c.height=innerHeight}
+size();addEventListener('resize',size);
+const balls=Array.from({length:45},()=>({x:Math.random()*w,y:Math.random()*h,r:1.5+Math.random()*3,vx:(Math.random()-.5)*.5,vy:-.2-Math.random()*.6,col:colors[Math.floor(Math.random()*3)]}));
+function draw(){
+x.clearRect(0,0,w,h);
+for(const b of balls){
+b.x=(b.x+b.vx+w)%w;b.y+=b.vy;if(b.y<-10)b.y=h+10;
+x.beginPath();x.arc(b.x,b.y,b.r,0,Math.PI*2);
+x.fillStyle=`rgba(${b.col},.75)`;x.shadowColor=`rgb(${b.col})`;x.shadowBlur=15;x.fill();
+}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(draw);
+}
+draw();
 })();
 </script>
+
 </body>
 </html>
