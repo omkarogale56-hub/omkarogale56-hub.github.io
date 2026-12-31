@@ -32,7 +32,7 @@ h2{margin:40px 0 12px}
 <div class="case"><b>TC-03: Empty fields</b><br>Expected: a message says the username is required.</div>
 
 <h2>Education</h2>
-<p><b>Computer Diploma</b> (third year)<br>Sau. Shantidevi Chavan Polytechnic</p>
+<p><b>Computer Diploma<br>Sau. Shantidevi Chavan Polytechnic</p>
 
 <h2>Contact</h2>
 <p>Email: <a href="mailto:omkarogale56@gmail.com">omkarogale56@gmail.com</a></p>
@@ -66,7 +66,7 @@ h2{margin:40px 0 12px}
       requestAnimationFrame(autoScroll);
     }
   }
-  setTimeout(autoScroll, 3000);
+  setTimeout(autoScroll, 4000);
 </script>
 <style>
   html { background: #0a0f2c !important; }
@@ -129,7 +129,7 @@ h2{margin:40px 0 12px}
   #intro.gone { opacity: 0; transform: scale(1.6); pointer-events: none; }
   h1 { animation: glitch 2.5s infinite; }
   @keyframes glitch {
-    0%, 90%, 100% { text-shadow: 0 0 18px #4dd8ff; }
+    0%, 90%, 10% { text-shadow: 0 0 18px #4dd8ff; }
     92% { text-shadow: -5px 0 #ff2e88, 5px 0 #00fff0; }
     96% { text-shadow: 5px 0 #ff2e88, -5px 0 #00fff0; }
   }
@@ -137,21 +137,6 @@ h2{margin:40px 0 12px}
          cursor: pointer; transition: left 1.5s, top 1.5s; }
   #score { position: fixed; right: 12px; bottom: 12px; z-index: 50; background: #131b45;
            border: 1px solid #4dd8ff; border-radius: 20px; padding: 6px 14px; color: #fff; }
-
-
-  const bug = document.getElementById('bug');
-  const score = document.getElementById('score');
-  let caught = 0;
-  function move() {
-    bug.style.left = Math.random() * (innerWidth - 50) + 'px';
-    bug.style.top = Math.random() * (innerHeight - 60) + 'px';
-  }
-  setInterval(move, 1800);
-  bug.addEventListener('pointerdown', () => {
-    caught++;
-    score.textContent = 'Bugs caught: ' + caught;
-    bug.textContent = '💥';
-    setTimeout(() => { bug.textContent = '🐞'; move(); }, 400);
   });
 })();
 </script>
