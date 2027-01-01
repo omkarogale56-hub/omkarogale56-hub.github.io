@@ -99,7 +99,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame
 draw();
 })();
 </script>
-<script>
+ <script>
 window.addEventListener('load', function () {
   var timer;
   function stop() { clearInterval(timer); }
@@ -108,16 +108,16 @@ window.addEventListener('load', function () {
     timer = setInterval(function () {
       window.scrollBy({ top: 1, behavior: 'instant' });
       if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) stop();
-    }, 20);
+    }, 30);
   }, 2000);
 
   ['wheel', 'touchstart', 'mousedown', 'keydown'].forEach(function (e) {
     window.addEventListener(e, function () {
       stop();
-      setTimeout(stop, 1100);
+      setTimeout(stop, 2100);
     }, { passive: true });
   });
 });
-
+</script>
 </body>
 </html>
