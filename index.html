@@ -108,13 +108,13 @@ window.addEventListener('load', function () {
     timer = setInterval(function () {
       window.scrollBy({ top: 1, behavior: 'instant' });
       if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) stop();
-    }, 30);
-  }, 2000);
+    }, 10);
+  }, 1000);
 
   ['wheel', 'touchstart', 'mousedown', 'keydown'].forEach(function (e) {
     window.addEventListener(e, function () {
       stop();
-      setTimeout(stop, 2100);
+      setTimeout(stop, 1100);
     }, { passive: true });
   });
 });
