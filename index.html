@@ -99,5 +99,25 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame
 draw();
 })();
 </script>
+<script>
+window.addEventListener('load', function () {
+  var timer;
+  function stop() { clearInterval(timer); }
+
+  setTimeout(function () {
+    timer = setInterval(function () {
+      window.scrollBy({ top: 1, behavior: 'instant' });
+      if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) stop();
+    }, 20);
+  }, 2000);
+
+  ['wheel', 'touchstart', 'mousedown', 'keydown'].forEach(function (e) {
+    window.addEventListener(e, function () {
+      stop();
+      setTimeout(stop, 1100);
+    }, { passive: true });
+  });
+});
+
 </body>
 </html>
